@@ -1,0 +1,105 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login / Subscribe</title>
+</head>
+<body>
+
+    <!--  -->
+    <header class="navbar">
+        <div class="logo">
+            <h2>U</h2>
+        </div>
+
+        <nav>
+            <a href="help.html">Help</a>
+            <a href="login.html">Login</a>
+            <img src="avatar.png" alt="User Avatar" width="40">
+        </nav>
+    </header>
+
+
+    <!--   -->
+    <main class="auth-container">
+
+        <h1>Login / Subscribe</h1>
+
+        <div class="auth-box">
+
+            <!-- ===== hna log in  ===== -->
+            <section class="login-section">
+                <form>
+
+                    <input type="email" placeholder="Email" required>
+                     <br><br>
+
+                    <input type="password" placeholder="Password" required>
+                     <br><br>
+                    <button type="submit">Login</button>
+
+                </form>
+            </section>
+
+
+            <hr>
+
+            <h3>or</h3>
+            <h2>Subscribe</h2>
+
+            <!--  whna Subscribe   -->
+            <section class="subscribe-section">
+                <form>
+
+                    <input type="text" placeholder="User Name" required>
+                    <input type="text" placeholder="Family name" required>
+                    <br><br>
+
+                    <input type="email" placeholder="Email" required>
+                    <br><br>
+
+                    <input type="password" placeholder="Password" required>
+                    <br><br>
+
+                    <select required>
+                        <option value="">Specialty</option>
+                        <option>Computer Science</option>
+                        <option>Mathematics</option>
+                        <option>Physics</option>
+                    </select>
+
+                    <br><br>
+
+                    <select required>
+                        <option value="">Academic level</option>
+                        <option>L1</option>
+                        <option>L2</option>
+                        <option>L3</option>
+                        <option>Master 1</option>
+                        <option>Master 2</option>
+                    </select>
+
+                    <br><br>
+
+                    <label>Profile photo:</label>
+                    <input type="file" name="profile_photo" accept="image/*">
+                    <br><br>
+
+                    <label>Student card photo:</label>
+                    <input type="file" name="student_card_photo" accept="image/*">
+                    <br><br>
+
+                    <input type="text" placeholder="Student ID" required   title="Please enter an 8-digit student ID">
+                    <br><br>
+
+                    <button type="submit" >Subscribe </button>
+
+                </form>
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+</html>
